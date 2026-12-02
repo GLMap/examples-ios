@@ -67,8 +67,8 @@ class TrackArrowsDemo: DemoMapViewController {
 
             title = "Track Arrows"
             // GLMapLineArrow draws one prominent arrow at a route maneuver.
-            guard route.allManeuvers.count > 2 else { return }
-            let maneuver = route.allManeuvers[1]
+            guard route.maneuvers.count > 2 else { return }
+            let maneuver = route.maneuvers[1]
             maneuverArrow?.setLine(maneuver.line, index: maneuver.lineStartIndex)
 
             map.animate { anim in
